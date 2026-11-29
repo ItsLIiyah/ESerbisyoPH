@@ -165,7 +165,7 @@ class ESerbisyoDashboard extends JFrame {
         welcome.setAlignmentX(Component.LEFT_ALIGNMENT);
 
         JLabel intro = new JLabel("Access government services in one convenient place.");
-        intro.setFont(new Font("Arial", Font.PLAIN, 14));
+        intro.setFont(new Font("Arial", Font.PLAIN, 12));
         intro.setForeground(new Color(90, 100, 115));
         intro.setAlignmentX(Component.LEFT_ALIGNMENT);
 
@@ -259,7 +259,7 @@ class ESerbisyoDashboard extends JFrame {
 
         JLabel valueLabel = new JLabel(value);
         valueLabel.setForeground(Color.WHITE);
-        valueLabel.setFont(new Font("Arial", Font.BOLD, 30));
+        valueLabel.setFont(new Font("Arial", Font.BOLD, 12));
 
         textPanel.add(titleLabel);
         textPanel.add(Box.createVerticalStrut(4));
