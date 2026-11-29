@@ -1,5 +1,5 @@
 
-package com.mycompany.ESerbisyoPH;
+package com.mycompany.ESerbisyo_ph;
 
 import java.awt.BorderLayout;
 import java.awt.Color;
@@ -32,7 +32,7 @@ public class ESerbisyoPH {
         private String name;
         private String description;
 
-        public GovernmentService(String name, String descript) {
+        public GovernmentService(String name, String descriptSDion) {
             this.name = name;
             this.description = description;
         }
@@ -109,7 +109,7 @@ class ESerbisyoDashboard extends JFrame {
 
     public ESerbisyoDashboard() {
         setTitle("ESerbisyoPH | Government Agency");
-        setSize(1000, 820);
+        setSize(1000, 720);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
         setMinimumSize(new Dimension(700, 600));
@@ -128,7 +128,7 @@ class ESerbisyoDashboard extends JFrame {
 
         JLabel logo = new JLabel("ESerbisyoPH ");
         logo.setForeground(Color.WHITE);
-        logo.setFont(new Font("Arial", Font.BOLD, 26));
+        logo.setFont(new Font("Arial", Font.BOLD, 12));
 
         JLabel tagline = new JLabel("PUBLIC SERVICE • TRANSPARENCY • COMMUNITY");
         tagline.setForeground(Color.WHITE);
@@ -160,7 +160,7 @@ class ESerbisyoDashboard extends JFrame {
         content.setLayout(new BoxLayout(content, BoxLayout.Y_AXIS));
 
         JLabel welcome = new JLabel("Welcome to Your Government Portal");
-        welcome.setFont(new Font("Arial", Font.BOLD, 30));
+        welcome.setFont(new Font("Arial", Font.BOLD, 25));
         welcome.setForeground(navy);
         welcome.setAlignmentX(Component.LEFT_ALIGNMENT);
 
@@ -214,7 +214,7 @@ class ESerbisyoDashboard extends JFrame {
             ));
 
             JLabel name = new JLabel(service.getName());
-            name.setFont(new Font("Arial", Font.BOLD, 17));
+            name.setFont(new Font("Arial", Font.BOLD, 12));
             name.setForeground(navy);
 
             JTextArea description = new JTextArea(service.getDescription());
@@ -222,7 +222,7 @@ class ESerbisyoDashboard extends JFrame {
             description.setLineWrap(true);
             description.setEditable(false);
             description.setOpaque(false);
-            description.setFont(new Font("Arial", Font.PLAIN, 13));
+            description.setFont(new Font("Arial", Font.PLAIN, 12));
             description.setForeground(new Color(75, 85, 100));
 
             JButton learnMore = new JButton("View Services");
@@ -252,10 +252,10 @@ class ESerbisyoDashboard extends JFrame {
         JPanel textPanel = new JPanel();
         textPanel.setOpaque(false);
         textPanel.setLayout(new BoxLayout(textPanel, BoxLayout.Y_AXIS));
-
+   
         JLabel titleLabel = new JLabel(title);
         titleLabel.setForeground(Color.WHITE);
-        titleLabel.setFont(new Font("Arial", Font.PLAIN, 15));
+        titleLabel.setFont(new Font("Arial", Font.PLAIN, 12));
 
         JLabel valueLabel = new JLabel(value);
         valueLabel.setForeground(Color.WHITE);
